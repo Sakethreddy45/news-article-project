@@ -1,0 +1,16 @@
+{% if error %}
+<div class="alert alert-danger">
+    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+    {{ error }}
+</div>
+{% else %}
+<div class="article-box">
+    {% if article_title %}
+    <h4 class="article-title mb-3">{{ article_title }}</h4>
+    {% endif %}
+    
+    <div class="article-body">
+        {{ content | safe }}
+    </div>
+</div>
+{% endif %}
